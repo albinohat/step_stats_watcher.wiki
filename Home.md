@@ -68,7 +68,6 @@ Stepmania Stats Watcher uses an INI-formatted configuration file to modify its b
 
 All configuration file entries are required. Stepmania Stat Watcher will not run if there are missing or invalid attributes in the configuration file. 
 
-`api_key` - An alpha-numeric string given to developers to authenticate their identities when using the osu! API. NEVER give this to anyone. When using this code or the [osu!api](https://github.com/peppy/osu-api/wiki) directly, avoid putting your API Key directly in your code. You can request an API key for your osu! account [here](https://osu.ppy.sh/p/api).  
 `input_stats_path` - The full path to the Stats.xml file containing player stats.
 `output_stats_path` - The full path to the file to store the stats extracted from the Stats.xml file.
 `output_diff_path` - The full path to the file to store the changes in player stats.
