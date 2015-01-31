@@ -58,7 +58,7 @@ Stepmania Stats Watcher uses an INI-formatted configuration file to modify its b
 ### <a name="3.1"></a> 3.1. Example Configuration File
 
     [step_stats_watcher]
-    input_stats_path=C:\Users\ayyy\AppData\Roaming\StepMania 5\Save\LocalProfiles\00000000\Stats.xml  
+    input_stats_path=C:\Users\ayyy\AppData\Roaming\StepMania 5\Save\LocalProfiles\00000000\Stats.xml
     output_stats_path=D:\Stream\stepmania_stats.txt
     output_diff_path=D:\Streamstepmania_diff.txt
     stats_refresh=15
@@ -68,9 +68,9 @@ Stepmania Stats Watcher uses an INI-formatted configuration file to modify its b
 
 All configuration file entries are required. Stepmania Stat Watcher will not run if there are missing or invalid attributes in the configuration file. 
 
-`input_stats_path` - The full path to the Stats.xml file containing player stats.
-`output_stats_path` - The full path to the file to store the stats extracted from the Stats.xml file.
-`output_diff_path` - The full path to the file to store the changes in player stats.
+`input_stats_path` - The full path to the Stats.xml file containing player stats.  
+`output_stats_path` - The full path to the file to store the stats extracted from the Stats.xml file.  
+`output_diff_path` - The full path to the file to store the changes in player stats.  
 `stats_refresh` - How often the osu!api should be queried for player stats. Must be >= 10.  
 `diff_refresh`  - How long to keep changes in stats (+/- In rank, pp, accuracy) before removing them from the diff files. Must be < stats_refresh.  
 
