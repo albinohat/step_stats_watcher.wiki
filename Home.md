@@ -58,7 +58,7 @@ Stepmania Stats Watcher uses an INI-formatted configuration file to modify its b
 ### <a name="3.1"></a> 3.1. Example Configuration File
 
     [step_stats_watcher]
-    input_stats_path=C:\Users\ayyy\AppData\Roaming\StepMania 5\Save\LocalProfiles\00000000\Stats.xml
+    input_stats_path=C:\Users\ayyy\AppData\Roaming\StepMania 5\Save\LocalProfiles\00000000\Stats.xml  
     output_stats_path=D:\Stream\stepmania_stats.txt
     output_diff_path=D:\Streamstepmania_diff.txt
     stats_refresh=15
